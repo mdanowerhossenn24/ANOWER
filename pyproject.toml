@@ -1,0 +1,10 @@
+[project]
+name = "anower"
+version = "1.0.0"
+authors = [{ name = "Anower" }]
+dependencies = ["flet"]
+
+[tool.flet]
+org = "com.anower"
+product = "ANOWER"
+copyright = "Copyright (C) 2026 Anower"
