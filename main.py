@@ -139,7 +139,7 @@ def main(page: ft.Page):
         story_input,
         ft.Row(
             [
-                ft.ElevatedButton("ছবি সিলেক্ট করুন", icon=ft.Icons.IMAGE, on_click=pick_image),
+                ft.Button("ছবি সিলেক্ট করুন", icon=ft.Icons.IMAGE, on_click=pick_image),
                 image_status,
             ],
             wrap=True,
